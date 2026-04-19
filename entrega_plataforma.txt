@@ -1,0 +1,20 @@
+Asignación Módulo 2 – Aplicación de línea de comandos en Python con SQLite
+
+Se adjunta el repositorio en GitHub correspondiente al módulo 2. El proyecto consiste en una aplicación de consola para administrar una biblioteca personal, almacenando los datos en una base de datos SQLite.
+
+El repositorio contiene:
+- Código fuente en Python
+- Base de datos modelada en SQLite
+- Archivo README con descripción e instrucciones de ejecución
+- Script SQL con la estructura de la tabla principal
+
+Funcionalidades implementadas:
+- Agregar nuevo libro
+- Actualizar información de un libro
+- Eliminar libro existente
+- Ver listado de libros
+- Buscar libros por título, autor o género
+- Salir del programa correctamente
+
+Enlace del repositorio:
+[AQUÍ PEGAR EL LINK DE GITHUB]
